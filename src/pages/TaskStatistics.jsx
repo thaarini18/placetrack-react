@@ -7,7 +7,7 @@ export default function TaskStatistics() {
   useEffect(() => {
     async function fetchRecords() {
       try {
-        const res = await fetch('http://localhost:3500/api/tasks', {
+        const res = await fetch('https://placetrack-express1.onrender.com/api/tasks', {
   headers: { 'x-api-key': 'placetrack2025' }
 })
         const data = await res.json()

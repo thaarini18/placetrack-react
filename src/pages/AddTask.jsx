@@ -17,7 +17,7 @@ export default function AddTask() {
       return
     }
     try {
-      const res = await fetch('http://localhost:3500/api/add', {
+      const res = await fetch('https://placetrack-express1.onrender.com/api/add', {
   method: 'POST',
   headers: {
     'Content-Type': 'application/json',

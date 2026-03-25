@@ -21,7 +21,7 @@ export default function TaskList() {
     }
     // If nothing in localStorage fetch from backend
     try {
-      const res = await fetch('http://localhost:3500/api/tasks', {
+      const res = await fetch('https://placetrack-express1.onrender.com/api/tasks', {
   headers: { 'x-api-key': 'placetrack2025' }
 })
       const data = await res.json()
@@ -39,7 +39,7 @@ export default function TaskList() {
 
   async function handleToggle(id) {
     try {
-      const res = await fetch(`http://localhost:3500/api/update/${id}`, {
+      const res = await fetch(`https://placetrack-express1.onrender.com/api/update/${id}`, {
   headers: { 'x-api-key': 'placetrack2025' }
 })
       const updatedRecord = await res.json()
@@ -52,7 +52,7 @@ export default function TaskList() {
 
   async function handleDelete(id) {
     try {
-      await fetch(`http://localhost:3500/api/delete/${id}`, {
+      await fetch(`https://placetrack-express1.onrender.com/api/delete/${id}`, {
   method: 'DELETE',
   headers: { 'x-api-key': 'placetrack2025' }
 })
